@@ -1,0 +1,4 @@
+Lithium-ion batteries store energy through reversible movement of lithium ions between electrodes.
+Silicon anodes can offer higher theoretical capacity than graphite but experience significant volume expansion during cycling.
+Solid-state electrolytes aim to improve safety by replacing flammable liquid electrolytes; ionic conductivity and interface stability remain important engineering challenges.
+A research summary should distinguish measured results, hypotheses, and proposed future work.
